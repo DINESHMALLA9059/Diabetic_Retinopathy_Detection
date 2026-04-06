@@ -1,0 +1,68 @@
+# ======================
+# 🔹 Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+*.db
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# ======================
+# 🔹 ML / DL files
+# ======================
+# Model weights (very large)
+*.h5
+*.pt
+*.pth
+*.ckpt
+
+# Dataset (DO NOT PUSH)
+dataset/
+temp_dataset/
+training/
+
+# ======================
+# 🔹 Logs & temp
+# ======================
+logs/
+*.log
+tmp/
+temp/
+
+# ======================
+# 🔹 OS files
+# ======================
+.DS_Store
+Thumbs.db
+
+# ======================
+# 🔹 Node / React
+# ======================
+frontend/node_modules/
+frontend/dist/
+
+# Optional (lock file keep if needed)
+# frontend/package-lock.json
+
+# ======================
+# 🔹 IDE
+# ======================
+.vscode/
+.idea/
+
+# ======================
+# 🔹 Environment variables
+# ======================
+.env
+.env.*
+
+# ======================
+# 🔹 Build / cache
+# ======================
+.cache/
